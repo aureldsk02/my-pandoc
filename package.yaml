@@ -1,0 +1,81 @@
+name:                my-pandoc
+version:             0.2.0.0
+github:              "[your-username]/my-pandoc"
+license:             MIT
+author:              "[Your Name]"
+maintainer:          "[your-email]"
+copyright:           "2025 [Your Name]"
+
+extra-source-files:
+- README.md
+- CHANGELOG.md
+
+description:         Enhanced Pandoc-like document converter supporting XML, JSON, and Markdown formats
+
+dependencies:
+- base >= 4.7 && < 5
+
+ghc-options:
+- -Wall
+- -Wcompat
+- -Widentities
+- -Wincomplete-record-updates
+- -Wincomplete-uni-patterns
+- -Wmissing-export-lists
+- -Wmissing-home-modules
+- -Wpartial-fields
+- -Wredundant-constraints
+
+library:
+  source-dirs: src
+  dependencies:
+    - optparse-applicative
+    - text
+    - bytestring
+    - scotty
+    - aeson
+    - wai
+    - wai-cors
+    - wai-extra
+
+executables:
+  my-pandoc-exe:
+    main:                Main.hs
+    source-dirs:         app
+    ghc-options:
+      - -threaded
+      - -rtsopts
+      - -with-rtsopts=-N
+    dependencies:
+      - my-pandoc
+      - optparse-applicative
+
+  my-pandoc-web:
+    main:                WebServer.hs
+    source-dirs:         app/web
+    ghc-options:
+      - -threaded
+      - -rtsopts
+      - -with-rtsopts=-N
+    dependencies:
+      - my-pandoc
+      - scotty
+      - aeson
+      - text
+      - wai
+      - wai-cors
+      - wai-extra
+
+
+
+tests:
+  my-pandoc-test:
+    main:                Spec.hs
+    source-dirs:         test
+    ghc-options:
+      - -threaded
+      - -rtsopts
+      - -with-rtsopts=-N
+    dependencies:
+      - my-pandoc
+      - hspec

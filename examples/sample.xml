@@ -1,0 +1,19 @@
+<document>
+    <header title="Sample Document">
+      <author>John Doe</author>
+      <date>2025-11-20</date>
+    </header>
+    <body>
+        <section title="Introduction">
+            <paragraph>This is a sample document with various formatting options.</paragraph>
+        </section>
+        <section title="Features">
+            <list>
+                <paragraph>Support for lists</paragraph>
+                <paragraph>**Bold text**</paragraph>
+                <paragraph>*Italic text*</paragraph>
+                <paragraph>`Code snippets`</paragraph>
+            </list>
+        </section>
+    </body>
+</document>

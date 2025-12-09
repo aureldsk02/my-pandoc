@@ -1,0 +1,25 @@
+# Haskell Stack
+.stack-work/
+*.cabal
+*~
+
+# Build artifacts
+my-pandoc
+my-pandoc-web
+my-pandoc-gui
+dist/
+dist-newstyle/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log

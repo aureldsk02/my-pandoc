@@ -1,0 +1,17 @@
+{
+    "header": {
+        "title": "Sample Document",
+        "author": "John Doe",
+        "date": "2025-11-20"
+    },
+    "body": [
+        {
+            "section": {
+                "title": "Introduction",
+                "content": [
+                    ["This is a sample document with various formatting options."]
+                ]
+            }
+        }
+    ]
+}
